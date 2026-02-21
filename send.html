@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>ارسال نهایی گزارش</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS اصلی پروژه -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- کتابخانه تبدیل HTML به عکس -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+<!-- صفحه اصلی ارسال -->
+<div class="container">
+  <h3>📤 ارسال نهایی گزارش روزانه</h3>
+
+  <button onclick="sendAll()">ارسال و دانلود تصویر</button>
+
+  <p id="finalMessage" class="message-success"></p>
+
+  <!-- عکس موفقیت بعد از دانلود -->
+  <img
+    id="downloadImage"
+    src="https://i.ibb.co/6v1v8nZ/download-success.png"
+    alt="ارسال شد"
+    style="display:none;"
+  >
+</div>
+
+<!-- ناحیه خروجی تصویر (مخفی) -->
+<div
+  id="exportArea"
+  style="
+    display:none;
+    width:350px;
+    padding:20px;
+    background:white;
+    font-family:Tahoma;
+    direction:rtl;
+  "
+>
+
+  <!-- لوگو تیم -->
+  <div style="text-align:center; margin-bottom:10px;">
+    <img
+      src="logo.png"
+      alt="لوگو تیم"
+      style="
+        width:80px;
+        height:80px;
+        border-radius:50%;
+        object-fit:cover;
+        box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      "
+    >
+  </div>
+
+  <!-- عنوان -->
+  <h3 style="text-align:center; color:#0a58ca;">
+    گزارش روزانه بازیکن
+  </h3>
+
+  <hr>
+
+  <!-- اطلاعات -->
+  <p><b>نام بازیکن:</b> <span id="exPlayer"></span></p>
+  <p><b>تغذیه:</b> <span id="exFood"></span></p>
+  <p><b>تمرین:</b> <span id="exTraining"></span></p>
+  <p><b>خواب:</b> <span id="exSleep"></span></p>
+  <p><b>وظایف:</b> <span id="exTasks"></span></p>
+  <p><b>پیشرفت:</b> <span id="exProgress"></span></p>
+
+  <hr>
+
+  <!-- تاریخ -->
+  <p style="font-size:12px; text-align:center;">
+    تاریخ: <span id="exDate"></span>
+  </p>
+
+</div>
+
+<script src="send.js"></script>
+</body>
+</html>

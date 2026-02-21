@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پیشرفت</title>
+<style>
+body { font-family:Tahoma; background:#e6f0ff; text-align:center; }
+.container { max-width:400px; margin:50px auto; padding:20px; background:white; border-radius:15px; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+input[type=checkbox] { margin:5px; }
+button { padding:10px 20px; border:none; border-radius:6px; background:#3399ff; color:white; cursor:pointer; }
+button:hover { background:#007acc; }
+p { color:green; font-weight:bold; margin-top:15px; }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h3>📈 پیشرفت</h3>
+شوت <input type="checkbox" id="progress_shoot">
+پاس <input type="checkbox" id="progress_pass">
+دریبل <input type="checkbox" id="progress_dribble"><br>
+استقامت <input type="checkbox" id="progress_stamina">
+دروزابانی <input type="checkbox" id="progress_goalkeeping">
+هوازی <input type="checkbox" id="progress_aerobic"><br><br>
+<button onclick="saveProgress()">ذخیره پیشرفت</button>
+<p id="progressMessage"></p>
+</div>
+<script src="progress.js"></script>
+</body>
+</html>

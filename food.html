@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تغذیه</title>
+<style>
+body { font-family:Tahoma; background:#e6f0ff; text-align:center; }
+.container { max-width:400px; margin:50px auto; padding:20px; background:white; border-radius:15px; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+input[type=radio] { margin:0 5px; }
+button { padding:10px 20px; border:none; border-radius:6px; background:#3399ff; color:white; cursor:pointer; }
+button:hover { background:#007acc; }
+p { color:green; font-weight:bold; margin-top:15px; }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h3>🍽 تغذیه</h3>
+
+  صبحانه:<br>
+  کم <input type="radio" name="breakfast" value="کم">
+  متوسط <input type="radio" name="breakfast" value="متوسط">
+  زیاد <input type="radio" name="breakfast" value="زیاد"><br>
+
+  ناهار:<br>
+  کم <input type="radio" name="lunch" value="کم">
+  متوسط <input type="radio" name="lunch" value="متوسط">
+  زیاد <input type="radio" name="lunch" value="زیاد"><br>
+
+  شام:<br>
+  کم <input type="radio" name="dinner" value="کم">
+  متوسط <input type="radio" name="dinner" value="متوسط">
+  زیاد <input type="radio" name="dinner" value="زیاد"><br><br>
+
+  <button onclick="saveFood()">ذخیره تغذیه</button>
+  <p id="foodMessage"></p>
+</div>
+<script src="food.js"></script>
+</body>
+</html>

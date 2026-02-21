@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خواب</title>
+<style>
+body { font-family:Tahoma; background:#e6f0ff; text-align:center; }
+.container { max-width:400px; margin:50px auto; padding:20px; background:white; border-radius:15px; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+input { padding:8px; margin:5px 0; width:90%; border-radius:6px; border:1px solid #ccc; }
+button { padding:10px 20px; border:none; border-radius:6px; background:#3399ff; color:white; cursor:pointer; }
+button:hover { background:#007acc; }
+p { color:green; font-weight:bold; margin-top:15px; }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h3>😴 خواب</h3>
+ساعت خوابیدن:<br>
+<input type="time" id="sleepTime"><br>
+ساعت بیدار شدن:<br>
+<input type="time" id="wakeTime"><br><br>
+<button onclick="saveSleep()">ذخیره خواب</button>
+<p id="sleepMessage"></p>
+</div>
+<script src="sleep.js"></script>
+</body>
+</html>

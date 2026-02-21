@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وظایف روزانه</title>
+<style>
+body { font-family:Tahoma; background:#e6f0ff; text-align:center; }
+.container { max-width:400px; margin:50px auto; padding:20px; background:white; border-radius:15px; box-shadow:0 0 10px rgba(0,0,0,0.2);}
+textarea { width:90%; height:100px; padding:8px; margin:5px 0; border-radius:6px; border:1px solid #ccc; }
+button { padding:10px 20px; border:none; border-radius:6px; background:#3399ff; color:white; cursor:pointer; }
+button:hover { background:#007acc; }
+p { color:green; font-weight:bold; margin-top:15px; }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h3>📋 وظایف روزانه</h3>
+<textarea id="tasks" placeholder="وظایف خود را بنویسید"></textarea><br>
+<button onclick="saveTasks()">ذخیره وظایف</button>
+<p id="tasksMessage"></p>
+</div>
+<script src="tasks.js"></script>
+</body>
+</html>
